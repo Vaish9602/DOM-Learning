@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title>Simple Calculator with Basic Operations</title>
+        <style>
+            *{
+                padding:0;
+                margin:0;
+                box-sizing:border-box;
+
+            }
+            body{
+                height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                background-color:gainsboro;
+
+            }
+            .box{
+                height:300px;
+    width:500px;   
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    background-color: white;
+    border-radius: 10px;
+              
+            }
+            #result{
+                font-size: 40px;
+                font-weight:bold;
+            }
+            .button{
+    display:flex;
+    gap:10px;
+}
+button{
+    padding:8px 15px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <h1>Arithmetic operations</h1>
+            <p id="result">0</p>
+            <div class="button">
+                <button id="addition">+</button>
+                <button id="sub">-</button>
+                <button id="multiply">*</button>
+                <button id="division">/</button>
+                <button id="reset">reset</button>
+
+            </div>
+        </div>
+        <script src="script.js" ></script>
+    </body>
+   
+</html>

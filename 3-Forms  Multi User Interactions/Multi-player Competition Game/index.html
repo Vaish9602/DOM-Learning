@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Multi player competition game</title>
+        <style>
+            *{
+                padding:0;
+                margin:0;
+                box-sizing:border-box;
+            }
+            body{
+                height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                gap:15px;
+                background-color: gainsboro;
+            }
+            #form{
+                height:500px;
+                width:700px;
+                display:flex;
+                flex-direction:column;
+                justify-content:center;
+                align-items:center;
+                gap:15px;
+                background-color: white;
+                border-radius:10px;
+            }
+
+        </style>
+    </head>
+    <body>
+       
+       <form id="form">
+        <h1>Multi player competition game</h1>
+        <input type="text" id="playerName" placeholder="enter the player name" required/>
+        <input type="number" id="playerScore" placeholder="enter the player score" required/>
+        <button id="submit">submit</button>
+
+       </form>
+       <h3>LeaderBoard</h3>
+       <ul id="list">list</ul>
+       <h3 id="winner">winner</h3>
+        <script src="script.js"></script>
+    </body>
+</html>

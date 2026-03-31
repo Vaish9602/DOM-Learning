@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>counter with increment decrement reset</title>
+        <style>
+            *{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+     background-color:#f2f2f2;
+}
+
+.box{
+    height:220px;
+    width:250px;   
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    background-color: white;
+}
+#count{
+    font-size:40px;
+    font-weight:bold;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+}
+
+button{
+    padding:8px 15px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <h1>Counter</h1>
+            <p id="count">0</p>
+        
+       
+        <div class="buttons">
+             <button id="increment">+</button>
+        <button id="decrement">-</button>
+        <button id="reset">reset</button>
+        </div>
+         </div>
+       
+        <script src="script.js"></script>
+    </body>
+</html>

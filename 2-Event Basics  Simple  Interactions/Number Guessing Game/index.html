@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Number Guessing Game</title>
+<style>
+*{
+padding:0;
+margin:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:gainsboro;
+}
+
+.box{
+height:300px;
+width:500px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+gap:20px;
+background:white;
+border-radius:20px;
+}
+
+#randomNumber{
+font-size:40px;
+font-weight:bold;
+}
+
+.button{
+display:flex;
+gap:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>Number Guessing Game</h1>
+
+<p id="randomNumber">5</p>
+
+<div class="button">
+<button id="correct">Correct Guess</button>
+<button id="high">Too High</button>
+<button id="low">Too Low</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

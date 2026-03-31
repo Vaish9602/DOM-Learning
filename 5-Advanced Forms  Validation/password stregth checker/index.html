@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Password strength checker</title>
+        <style>
+            .error{
+                color: red;
+                font-weight: normal;
+        
+            }
+            .success{
+                color:green;
+                font-weight: bold;
+            }
+
+        </style>
+    </head>
+    <body>
+        <form id="form">
+            <label>Password checker:</label>
+            <input type="password" id="password" placeholder="enter your password"/>
+            <span id="passwordError" class="error"></span>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="successMsg" class="success"></p>
+        <script src="script.js"></script>
+    </body>
+</html>
